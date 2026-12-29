@@ -1,64 +1,78 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website pertama</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dion Ahza | Portofolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@500;700&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <nav>
-        <h1 class="judul_nav">Website Porto</h1>
-        <ul class="list_nav">
-            <li>Home</li>
-            <li>About</li>
-            <li>Contact</li>
-        </ul>
-    </nav>
-    <div class="hero">
-        <div class="hero-text">
-            <h1>Website Dion</h1>
-            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Itaque, quis ullam! Necessitatibus voluptas saepe, provident, enim facilis ducimus eius praesentium nobis blanditiis excepturi aliquid earum reprehenderit placeat nostrum, aliquam magnam.</p>
-            <a href="https://www.youtube.com/">Klik saya..</a>
-            <a href="page2.html">Pergi ke halaman ke 2</a>
-        </div>
-        <img src="https://marketplace.canva.com/FIC7s/MAEJvuFIC7s/1/tl/canva-cute-british-shorthair-kitten--MAEJvuFIC7s.png" alt="Gambar kucing">
-    </div>
-    <div class="about" id="contoh">
-        <img class="about_image" src="images/spiderman.jpg" alt="gambar spiderman">
-        <h2>My Skills</h2>
-        <ol>
-            <li>HTML</li>
-            <li>CSS</li>
-            <li>JS</li>
-        </ol>
-        <h2>My Education & Experience</h2>
-        <ul>
-            <li>SDN 1 Bogor</li>
-            <li>SMPN 2 Bekasi</li>
-            <li>SMAN 3 Jakarta</li>
-            <li>Universitas Indonesia</li>
-        </ul>
-    </div>
-    <hr>
-    <table border="1">
-        <tr> 
-            <th>Nama</th>
-            <th>Deskripsi</th>
-        </tr>
-        <tr>
-            <td>Jaka</td>
-            <td>Adalah rekan saya selama SMA</td>
-        </tr>
-        <tr>
-            <td>Heru</td>
-            <td>Adalah rekan saya selama SMP</td>
-        </tr>
-    </table>
-    <footer>
-        <p>Copyright &copy; Dion Ahza 2026</p>
-    </footer>
-    
-</body>
+<canvas id="bintang" aria-hidden="true"></canvas>
+<nav>
+  <a class="logo" href="#home">Dion Ahza</a>
+  <button id="menu" aria-expanded="false">Menu</button>
+  <ul>
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#proyek">Proyek</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+<main>
+<header id="home">
+  <div>
+    <h1>Halo, saya Dion.</h1>
+    <p>Saya seorang <span id="ketik">web developer</span></p>
+    <p>Saya membangun website dan aplikasi yang rapi, cepat, dan mudah dipakai.</p>
+    <a class="btn" href="#proyek">Lihat proyek</a>
+    <a class="btn garis" href="page2.html">Halaman kedua</a>
+  </div>
+  <div class="orbit">
+    <img src="images/spiderman.jpg" alt="Foto profil Dion">
+    <div class="cincin"><b>HTML</b></div>
+    <div class="cincin c2"><b>CSS</b></div>
+    <div class="cincin c3"><b>JS</b></div>
+  </div>
+</header>
 
+<section id="about">
+  <h2>Keahlian</h2>
+  <div class="grid">
+    <article><h3>HTML</h3><p>Struktur halaman yang semantik.</p></article>
+    <article><h3>CSS</h3><p>Tampilan responsif dan animasi.</p></article>
+    <article><h3>JavaScript</h3><p>Interaksi agar halaman terasa hidup.</p></article>
+  </div>
+  <h2>Pendidikan &amp; pengalaman</h2>
+  <ol class="jalur">
+    <li>SDN 1 Bogor</li><li>SMPN 2 Bekasi</li><li>SMAN 3 Jakarta</li><li>Universitas Indonesia</li>
+  </ol>
+  <h2>Teman seperjalanan</h2>
+  <div class="grid">
+    <article><h3>Jaka</h3><p>Rekan saya selama SMA.</p></article>
+    <article><h3>Heru</h3><p>Rekan saya selama SMP.</p></article>
+  </div>
+</section>
+
+<section id="proyek">
+  <h2>Proyek</h2>
+  <!-- Ganti nama dan deskripsi dengan proyek asli -->
+  <div class="grid">
+    <article><h3>Nama proyek 1</h3><p>Ceritakan masalah yang diselesaikan.</p><a href="https://github.com/DionAhza">Buka GitHub</a></article>
+    <article><h3>Nama proyek 2</h3><p>Tulis teknologi yang dipakai.</p><a href="https://github.com/DionAhza">Buka GitHub</a></article>
+    <article><h3>Nama proyek 3</h3><p>Jelaskan peran Anda di proyek ini.</p><a href="https://github.com/DionAhza">Buka GitHub</a></article>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Hubungi saya</h2>
+  <p>Punya ide atau ingin berkolaborasi? Kirim pesan lewat salah satu tautan ini.</p>
+  <a class="btn" href="https://www.linkedin.com/in/dion-ahza-rabbani-885a252a4">LinkedIn</a>
+  <a class="btn garis" href="https://github.com/DionAhza">GitHub</a>
+</section>
+</main>
+<footer>Copyright &copy; Dion Ahza 2026</footer>
+<script src="script.js"></script>
+</body>
 </html>
